@@ -1,3 +1,8 @@
+NAMA : DESI AGUSTIN
+NIM : 1800016148
+KELAS TEORI : C
+KELAS PRAK : C
+
 1. ketik npm instal -g @angular/cli
 
 2. ketik ng --version
